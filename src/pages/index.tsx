@@ -1,43 +1,32 @@
-import type { ReactNode } from "react";
-import clsx from "clsx";
-import Link from "@docusaurus/Link";
-import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
-import Layout from "@theme/Layout";
-import Heading from "@theme/Heading";
+import Link from '@docusaurus/Link';
+import Layout from '@theme/Layout';
+import styles from './index.module.css';
 
-import styles from "./index.module.css";
-
-function HomepageHeader() {
-  const { siteConfig } = useDocusaurusContext();
+export default function Home() {
   return (
-    <header className={clsx("hero hero--primary", styles.heroBanner)}>
-      <div className="container">
-        <Heading as="h1" className="hero__title">
-          {siteConfig.title}
-        </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
-          <Link
-            className="button button--secondary button--lg"
-            to="/docs/intro"
-          >
-            Get Started
+    <Layout description="Explore ConvoEd guides and video tutorials for teachers designing conversational activities and students taking part by voice or text.">
+      <main className={styles.home}>
+        <header className={styles.hero}>
+          <div>
+            <h1>Teachers' Assistant for Conversational Learning</h1>
+            <p>Teachers design the activity. ConvoEd guides each student through a conversation, asking follow-up questions as they explain their thinking.</p>
+            <Link className={styles.start} to="/docs/intro">See how ConvoEd works →</Link>
+          </div>
+          <img src="/img/hero.png" alt="" />
+        </header>
+        <div className={styles.guides}>
+          <Link to="/docs/teachers/managing-classes">
+            <h2>Teachers</h2>
+            <p>Set up a class, create activities and review conversations to give feedback.</p>
+            <span>Explore teacher guides →</span>
+          </Link>
+          <Link to="/docs/students/completing-an-activity">
+            <h2>Students</h2>
+            <p>Find an activity, respond by voice or text and check that your work is complete.</p>
+            <span>Read the student guide →</span>
           </Link>
         </div>
-      </div>
-    </header>
-  );
-}
-
-export default function Home(): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
-  return (
-    <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />"
-    >
-      <HomepageHeader />
-      <main></main>
+      </main>
     </Layout>
   );
 }

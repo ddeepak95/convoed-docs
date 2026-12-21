@@ -1,41 +1,11 @@
-# Website
+# ConvoEd Docs
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Use Node.js 20 or later. Run `npm ci` and `npm start` in this directory. Run `npm run typecheck` and `npm run build` to verify the site. Set `DOCS_URL` to the site's public origin before a production build. Local builds default to http://localhost:3000.
 
-## Installation
+## Video tutorials
 
-```bash
-yarn
-```
+Set each entry's `id` in [videos.ts](src/components/videos.ts) to the YouTube video ID (the value of `v` in a watch URL). Leave it empty to show the placeholder. Use public or unlisted videos with embedding enabled. Anyone who can read the docs can access the linked videos.
 
-## Local Development
+Tutorials use Markdown with the shared YouTubeVideo component. It displays the upload’s YouTube thumbnail and loads the player only when the reader selects play. If the thumbnail fails to load, the title remains playable. Set `sidebar_position` in the page front matter to order guides within each category.
 
-```bash
-yarn start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-yarn build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true yarn deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> yarn deploy
-```
-
-If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Follow the narration’s sequence and use current interface labels. Keep the written guide focused on essential choices and steps. Leave demo names and detailed examples in the video.
