@@ -1,4 +1,5 @@
 ---
+slug: /docs/teachers/managing-classes
 sidebar_position: 1
 title: Creating and Configuring Classes
 ---

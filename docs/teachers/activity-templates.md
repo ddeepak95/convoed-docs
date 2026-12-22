@@ -1,4 +1,5 @@
 ---
+slug: /docs/teachers/activity-templates
 sidebar_position: 2
 title: Activity Templates
 ---

@@ -1,4 +1,5 @@
 ---
+slug: /docs/teachers/invite-students
 sidebar_position: 4
 title: Adding Students Using an Invite Link
 ---

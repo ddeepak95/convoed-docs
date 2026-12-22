@@ -1,4 +1,5 @@
 ---
+slug: /docs/students/completing-an-activity
 sidebar_position: 1
 title: Completing an Activity as a Student
 ---

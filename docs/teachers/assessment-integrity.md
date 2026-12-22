@@ -1,4 +1,5 @@
 ---
+slug: /docs/teachers/assessment-integrity
 title: Assessment integrity
 description: Choose how to handle pasting and tab switching, and restore access after a suspension.
 unlisted: true

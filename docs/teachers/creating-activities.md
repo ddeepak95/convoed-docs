@@ -1,4 +1,5 @@
 ---
+slug: /docs/teachers/creating-activities
 sidebar_position: 3
 title: Creating Activities and Managing Submissions
 ---

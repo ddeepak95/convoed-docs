@@ -11,7 +11,7 @@ const config: Config = {
   onBrokenLinks: 'throw',
   presets: [
     ['classic', {
-      docs: {sidebarPath: './sidebars.ts'},
+      docs: {routeBasePath: '/', sidebarPath: './sidebars.ts'},
       blog: false,
       theme: {customCss: './src/css/custom.css'},
     } satisfies Preset.Options],
@@ -22,7 +22,8 @@ const config: Config = {
       title: 'Docs',
       logo: {alt: 'ConvoEd', src: 'img/convoed-logo.svg', srcDark: 'img/convoed-logo-dark.svg'},
       items: [
-        {to: '/docs/intro', label: 'Getting Started', position: 'left'},
+        {to: '/docs/quick-overview', label: 'Quick Overview', position: 'left'},
+        {to: '/docs/getting-started', label: 'Getting Started', position: 'left'},
         {to: '/docs/category/teachers', activeBaseRegex: '^/docs/(category/)?teachers(/|$)', label: 'Teachers', position: 'left'},
         {to: '/docs/students/completing-an-activity', label: 'Students', position: 'left'},
         {href: 'https://www.convoed.com', label: 'Open ConvoEd', position: 'right'},
